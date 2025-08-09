@@ -1,0 +1,76 @@
+# --- Python ---
+# Byte-compiled / optimized / C extensions
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+# Never commit your virtual environment folder
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+
+# --- Project-Specific ---
+# Large data files - should be downloaded by the user, not stored in Git
+data/raw/
+data/processed/
+# Note: An empty 'data' directory structure can be kept if you add a .gitkeep file inside.
+
+# Trained models and datasets - these are binary files and can be very large
+trained_models/
+*.h5
+*.hdf5
+*.keras
+*.pkl
+*.pickle
+*.pb
+
+# Generated output files - these are results, not source code
+generated_output/
+*.mid
+*.midi
+*.wav
+*.mp3
+
+# SoundFonts - these are large binary assets
+*.sf2
+*.sf3
+
+# Notebook checkpoints - temporary save files for Jupyter
+.ipynb_checkpoints
+
+
+# --- Editor & OS specific ---
+# IDE / Editor specific
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db

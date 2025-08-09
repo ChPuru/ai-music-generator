@@ -1,0 +1,53 @@
+midi-generation-engine/
+│
+├── data/
+│   ├── raw/
+│   │   ├── bach_chorales/
+│   │   └── lofi_synthwave/
+│   ├── processed/
+│   │   ├── bach_chorales_sequences.pkl
+│   │   └── lofi_synthwave_sequences.pkl
+│   └── external/
+│
+├── notebooks/
+│   ├── 01_data_exploration_and_preprocessing.ipynb
+│   ├── 02_neural_model_prototyping.ipynb
+│   ├── 03_rule_based_system_development.ipynb
+│   └── 04_evaluation_and_visualization.ipynb
+│
+├── src/
+│   ├── __init__.py
+│   ├── data_processing/
+│   │   ├── __init__.py
+│   │   └── midi_parser.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── neural_composer.py
+│   │   └── rule_based_composer.py
+│   ├── generation/
+│   │   ├── __init__.py
+│   │   └── main.py
+│   └── utils/
+│       ├── __init__.py
+│       └── audio_converter.py
+│
+├── trained_models/
+│   ├── neural_composer_v1.h5
+│   └── rule_based_configs.json
+│
+├── generated_output/
+│   ├── midi/
+│   │   ├── lonely_hacker_theme.mid
+│   │   └── angry_piano_jazz.mid
+│   └── audio/
+│       ├── lonely_hacker_theme.wav
+│       └── angry_piano_jazz.wav
+│
+├── tests/
+│   ├── test_data_processing.py
+│   ├── test_neural_composer.py
+│   └── test_rule_based_composer.py
+│
+├── .gitignore
+├── README.md
+└── requirements.txt

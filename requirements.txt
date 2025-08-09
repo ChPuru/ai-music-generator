@@ -1,0 +1,13 @@
+# requirements.txt
+
+# For MIDI and audio processing
+pretty_midi
+music21
+fluidsynth
+
+# For neural network modeling
+tensorflow
+numpy
+
+# For general utilities
+tqdm
